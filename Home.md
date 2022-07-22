@@ -6,6 +6,8 @@ Tú también puedes enviar mensajes masivos por WhatsApp!
 Comenzamos
 
 ### Parte 1.2:
-Continuando
+Continuando con la instalación de la librería
+
+!pip install pandas
 
 
