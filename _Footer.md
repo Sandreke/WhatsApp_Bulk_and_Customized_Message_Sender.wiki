@@ -1,1 +1,1 @@
-Primer footer
+!pip install pandas
