@@ -25,4 +25,7 @@ Continuando con la instalación de la librería
 
 !pip install pandas
 
+## Parte 2:
+
+### Parte 2.1:
 
