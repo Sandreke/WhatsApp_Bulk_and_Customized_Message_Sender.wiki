@@ -1,1 +1,2 @@
 [Datos](https://github.com/Sandreke/WhatsApp_Bulk_and_Customized_Message_Sender/blob/main/Datos.xlsx)
+[Parte 1 Recapitulación](https://github.com/Sandreke/WhatsApp_Bulk_and_Customized_Message_Sender/wiki#parte-1)
